@@ -1,12 +1,12 @@
 # Structure-Based Drug Design — Virtual Screening Pipeline
 ### AutoDock Vina | COX-2 Target | ROC/AUC Evaluation
-*BIO-4371 · Summer Semester 2025*
+
 
 ---
 
 ## Overview
 
-A complete, automated **Structure-Based Drug Design (SBDD)** pipeline for virtual screening, implemented in Python using **AutoDock Vina**. The pipeline targets **COX-2 (Cyclooxygenase-2)** using its crystal structure (PDB ID: `1cx2`) and evaluates screening performance with ROC/AUC and enrichment factor metrics.
+A complete, automated pipeline for virtual screening, implemented in Python using **AutoDock Vina**. The pipeline targets **COX-2 (Cyclooxygenase-2)** using its crystal structure (PDB ID: `1cx2`) and evaluates screening performance with ROC/AUC and enrichment factor metrics.
 
 The pipeline is designed to be **target-agnostic** — the binding site is detected automatically from the crystal ligand in any PDB file, making it straightforward to adapt to a new protein target.
 
