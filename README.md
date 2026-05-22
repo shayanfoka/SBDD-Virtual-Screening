@@ -169,30 +169,5 @@ Molecules are processed in chunks of 50 using Python's `ProcessPoolExecutor`. Ea
 - `energy_range = 0.5`
 - `timeout = 60 s` per molecule
 
-### Screening Evaluation
-- **ROC/AUC**: Actives labeled `1`, decoys labeled `0`; scores are negated docking energies (lower energy → higher rank → higher score)
-- **Enrichment Factor**: `EF(x%) = (actives_in_top_x%) / (total_actives × x%)`
-- **RMSD**: Computed with RDKit `rdMolAlign` against `crystal_ligand.pdb` (requires RDKit)
 
----
 
-## Key Design Decisions
-
-- **Open Babel instead of Meeko** for format conversion — better control over crystal ligand extraction and simpler cross-platform compatibility
-- **Separate `Prepare_receptor_only.py`** — isolates receptor prep so it can be rerun independently without re-docking
-- **Auto binding site** — pipeline works on any PDB target without manual coordinate input
-- **Chunk-based parallel processing** — prevents process pool exhaustion for large compound libraries
-
----
-
-## Related Projects
-
-- [KNIME-PROJECTS](https://github.com/shayanfoka/Knime-Projects) — QSPR Modeling with XGBoost (Chemoinformatics)
-- [streamlit_project_sh](https://github.com/shayanfoka/streamlit_project_sh) — Interactive ML & Data Analysis Dashboard
-
----
-
-## Author
-
-**Shayan Hatami** · Master's in Medical Informatics  
-[GitHub](https://github.com/shayanfoka)
