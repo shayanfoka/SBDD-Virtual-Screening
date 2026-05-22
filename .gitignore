@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated working directory (created at runtime)
+sbdd_work/
+complete_sbdd_pipeline/
+
+# Archives
+*.zip
+*.tar.gz
+*.gz
+
+# PDF reports
+*.pdf
+
+# Logs
+*.log
+
+# Temporary/intermediate files
+other-Data/
+crystal_temp.mol
+docked_temp.mol
+project.zip

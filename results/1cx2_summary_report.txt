@@ -1,0 +1,36 @@
+Structure-Based Drug Design - Virtual Screening Report
+============================================================
+
+Target: 1cx2
+Receptor: 1cx2-cox2/1cx2.pdb
+Ligands: dummy
+Decoys: dummy
+Date: 2025-07-07 21:00:58
+
+Dataset Statistics:
+  Total molecules: 1240
+  Active ligands: 40
+  Decoys: 1200
+  Active/Decoy ratio: 1:30.0
+
+Performance Metrics:
+  ROC AUC: 0.538
+  PR AUC: 0.037
+
+Enrichment Analysis:
+  top_1%: EF=2.58, Hit Rate=0.083, Actives=1
+  top_5%: EF=0.50, Hit Rate=0.016, Actives=1
+  top_10%: EF=0.50, Hit Rate=0.016, Actives=2
+  top_20%: EF=0.75, Hit Rate=0.024, Actives=6
+
+Top 10 scoring molecules:
+   1. decoy_0010              -8.46 kcal/mol (DECOY)
+   2. decoy_0836              -8.15 kcal/mol (DECOY)
+   3. decoy_1150              -8.10 kcal/mol (DECOY)
+   4. decoy_0961              -8.06 kcal/mol (DECOY)
+   5. decoy_0359              -8.05 kcal/mol (DECOY)
+   6. ligand_0005             -8.02 kcal/mol (ACTIVE)
+   7. decoy_0927              -7.95 kcal/mol (DECOY)
+   8. decoy_0375              -7.94 kcal/mol (DECOY)
+   9. decoy_0948              -7.93 kcal/mol (DECOY)
+  10. decoy_0357              -7.91 kcal/mol (DECOY)
